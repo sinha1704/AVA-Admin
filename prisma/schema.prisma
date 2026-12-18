@@ -1,0 +1,75 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         String   @default("USER") // "ADMIN" | "USER"
+  isActive     Boolean  @default(true)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model Solution {
+  id               String   @id @default(cuid())
+  number           Int      @unique
+  slug             String   @unique
+  title            String
+  pillar           String   // "p1" | "p2" | "p3" | "p4"
+  pillarLabel      String
+  category         String
+  deploymentWindow String
+  description      String
+  stack            String
+  compliance       String   @default("GDPR / HIPAA / India DPDP Compliant • 0% GST Export LUT")
+  isActive         Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Lead {
+  id           String   @id @default(cuid())
+  type         String   // "DEMO" | "AUTOPILOT" | "PILOT" | "CUSTOM_PROPOSAL"
+  name         String
+  email        String
+  phone        String?
+  company      String?
+  objective    String?
+  solutionSlug String?
+  status       String   @default("NEW") // "NEW" | "CONTACTED" | "QUALIFIED" | "CLOSED"
+  notes        String?
+  currency     String   @default("USD")
+  amount       Int?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model OtpSession {
+  id              String   @id @default(cuid())
+  phone           String
+  countryCode     String
+  market          String
+  useCase         String
+  otpCode         String
+  consentAccepted Boolean  @default(false)
+  verified        Boolean  @default(false)
+  expiresAt       DateTime
+  createdAt       DateTime @default(now())
+}
+
+model SiteSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     String
+  label     String
+  category  String   @default("GENERAL") // "TREASURY" | "GENERAL" | "TELEMETRY"
+  updatedAt DateTime @updatedAt
+}
