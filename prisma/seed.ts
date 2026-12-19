@@ -225,7 +225,7 @@ const SOLUTIONS = [
     pillarLabel: '04. Global Pods & Advisory',
     category: 'Talent Pods',
     deploymentWindow: '5 Business Days',
-    description: 'Scale faster with senior AI Architects and Python/LLM Engineers operating from our Salt Lake Sector V, Kolkata hub.',
+    description: 'Scale faster with senior AI Architects and Python/LLM Engineers operating from our New Town Ecospace Hub, Kolkata.',
     stack: 'Senior AI Architects, Python/LLM Engineers, Dedicated Kolkata Pod',
   },
   {
