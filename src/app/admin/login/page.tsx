@@ -41,9 +41,11 @@ export default function AdminLoginPage() {
       <div className="w-full max-w-md surface-card rounded-2xl p-8 space-y-6">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 flex items-center justify-center text-black font-black text-sm">
-              AVA
-            </div>
+            <img
+              src="/ava-logo.jpg"
+              alt="AVA Admin"
+              className="w-9 h-9 rounded-lg object-cover border border-amber-500/40 shrink-0"
+            />
             <div>
               <h1 className="font-bold text-base">AVATEK ADMIN</h1>
               <p className="text-[11px] text-slate-400">Enterprise Control Plane</p>

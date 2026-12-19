@@ -136,9 +136,11 @@ export default function AdminDashboard({
       {/* Top Bar */}
       <header className="border-b border-white/10 bg-[#0B0D13] px-4 sm:px-6 min-h-16 py-3 flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 flex items-center justify-center text-black font-black text-xs">
-            AVA
-          </div>
+          <img
+            src="/ava-logo.jpg"
+            alt="AVA Admin"
+            className="w-8 h-8 rounded-lg object-cover border border-amber-500/40 shrink-0"
+          />
           <div>
             <div className="font-bold text-sm">AVATEK ENTERPRISE ADMIN</div>
             <div className="text-[11px] text-slate-400">
