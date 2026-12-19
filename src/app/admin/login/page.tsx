@@ -72,10 +72,6 @@ export default function AdminLoginPage() {
               Avatek Global Technologies
             </div>
           </div>
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-300 text-[11px] font-mono">
-            <ShieldCheck className="w-3.5 h-3.5" />
-            ENTERPRISE CONTROL PLANE
-          </span>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-4">
@@ -116,10 +112,6 @@ export default function AdminLoginPage() {
             {loading ? 'Authenticating...' : 'Sign In to Admin Panel'}
           </button>
         </form>
-
-        <div className="text-center text-[11px] font-mono text-slate-500 pt-2 border-t border-white/5">
-          ZERO-TRUST RBAC • NEON POSTGRESQL SYNCED
-        </div>
       </motion.div>
     </div>
   );
